@@ -1,0 +1,106 @@
+filename,category,medicines,dosages,instructions,precautions
+1.txt,Prescription,"calpol, acetaminophen","4 g, 1-2 tablets","take 1-2 tablets every 4-6 hours as needed for pain/fever, take with food",avoid alcohol; consult a doctor if fever persists
+2.txt,Prescription,"azithromycin, zithromax","1 tablet, 500 mg",take 1 tablet daily for 3-5 days,avoid taking antacids; complete the full course
+3.txt,Prescription,"ciprobid, ciprofloxacin, ciplox",500-750 mg,take twice daily with water,avoid dairy products; stay hydrated
+4.txt,Prescription,"glucophage, metformin",500-2000 mg,take with meals,avoid alcohol; monitor blood sugar
+5.txt,Prescription,"prilosec, omeprazole",20 mg,"take 30 minutes before breakfast, use; consult a doctor for persistent symptoms",avoid prolonged use; consult a doctor for persistent symptoms
+6.txt,Prescription,"zestril, lisinopril",5-20 mg,take once daily at the same time,avoid potassium-rich foods; monitor blood pressure
+7.txt,Prescription,"amoxil, amoxicillin",500 mg,take every 8 hours,complete the course; report any allergic reactions
+8.txt,Prescription,"salbutamol, albuterol, ventolin",None,use 1-2 inhalations as needed,avoid overuse; may cause tremors
+9.txt,Prescription,"aspirin, ecosprin",75 mg,take once daily after meals,monitor for bleeding; avoid in ulcers
+10.txt,Prescription,finasteride,1-5 mg,"take once daily  , use by women or children; may cause hormonal changes  ",avoid use by women or children; may cause hormonal changes  
+11.txt,Prescription,albendazole,400 mg,take once after a meal,avoid in pregnancy unless recommended
+12.txt,Prescription,ranitidine,150 mg,"use without advice, take before meals or bedtime",avoid in long-term use without advice
+13.txt,Prescription,cetrizine,10 mg,take once daily,avoid alcohol
+14.txt,Prescription,montelukast,10 mg,take once daily in the evening,monitor for mood changes
+15.txt,Prescription,"doxylab, doxycycline",100-200 mg,"take with food to prevent nausea, take once daily with water","avoid sun exposure, take with food to prevent nausea"
+16.txt,Prescription,ibuprofen,"2400 mg, 200-400 mg",take every 6-8 hours with food,"avoid in ulcers or kidney disease, do not exceed 2400 mg/day"
+17.txt,Prescription,"chlorpheniramine, phenylephrine, paracetamol","1 tablet, 3-4 tablets","take 1 tablet every 6-8 hours, preferably after meals","avoid alcohol or sedatives, avoid driving or operating heavy machinery, consult a doctor if symptoms persist beyond 3 days"
+18.txt,Prescription,hydrochlorothiazide,5-25 mg,take in the morning to avoid nighttime urination,"monitor potassium levels; avoid dehydration, avoid nighttime urination"
+19.txt,Prescription,"pantocid, pantoprazole",40 mg,"use without consultation, take 30 minutes before meals",avoid long-term use without consultation
+20.txt,Prescription,atenolol,25-100 mg,take once daily in the morning,avoid abrupt withdrawal; monitor heart rate
+21.txt,Prescription,celecoxib,100-200 mg,take once or twice daily with food,avoid in people with ulcers; monitor for kidney issues
+22.txt,Prescription,acetazolamide,1000 mg,take once daily,monitor electrolytes; avoid in severe kidney or liver disease
+23.txt,Prescription,"levocetirizine, levofloxacin",5 mg,take once daily at bedtime,avoid alcohol; monitor for drowsiness
+24.txt,Prescription,acyclovir,200 mg,take 5 times daily with plenty of water,monitor for kidney function; complete the course
+25.txt,Prescription,tamsulosin,4 mg,take once daily after a meal,monitor for dizziness or low blood pressure
+26.txt,Prescription,albuterol,90 mg,use 1-2 puffs every 4-6 hours as needed,avoid overuse; may cause palpitations or tremors
+27.txt,Prescription,azithromycin,250-500 mg,take once daily on an empty stomach,complete the course; avoid in severe liver disease
+28.txt,Prescription,clindamycin,150-450 mg,"use; monitor for diarrhea bacterial infections, acne, take every 6-8 hours with plenty of water 150-450 mg per dose","avoid prolonged use; monitor for diarrhea bacterial infections, acne"
+29.txt,Prescription,chlorpheniramine,4 mg,take every 4–6 hours,avoid operating machinery
+30.txt,Prescription,valsartan,80-320 mg,take once daily at the same time,monitor for dizziness; avoid in pregnancy
+31.txt,Prescription,fluids,300 mg,take after meals to reduce stomach upset,monitor uric acid levels
+32.txt,Prescription,montelukast,10 mg,take once daily in the evening,monitor for mood changes
+33.txt,Prescription,pioglitazone,15-45 mg,take once daily with food,monitor blood sugar and liver function; avoid in heart failure
+34.txt,Prescription,amlodipine,10 mg,take once daily at the same time,monitor for swelling or dizziness
+35.txt,Prescription,clonazepam,2 mg,take twice daily as prescribed,avoid alcohol
+36.txt,Prescription,None,25-400 mg,take once or twice daily as prescribed,avoid abrupt discontinuation; monitor for skin rashes
+37.txt,Prescription,bisoprolol,10 mg,take once daily at the same time,avoid abrupt discontinuation; monitor for dizziness
+38.txt,Prescription,dexamethasone,4-16 mg,"use; monitor for side , take once daily or as prescribed",avoid long-term use; monitor for side 
+39.txt,Prescription,clotrimazole,None,"apply twice daily on clean, dry skin",avoid contact with eyes; complete the full course
+40.txt,Prescription,bupropion,300 mg,take once daily in the morning,monitor for mood changes; avoid alcohol
+41.txt,Prescription,parkinson,5-10 mg,take in the morning with or without food,avoid tyramine-rich foods; monitor for mood changes
+42.txt,Prescription,topiramate,25-400 mg,take once or twice daily,monitor for mood changes or cognitive issues
+43.txt,Prescription,phenytoin,100-300 mg,take at the same time daily,monitor blood levels and liver function
+44.txt,Prescription,meloxicam,5-15 mg,take once daily with food,avoid in ulcers or kidney disease
+45.txt,Prescription,diclofenac,100 mg,take twice daily with food or milk,avoid in ulcers or kidney problems
+46.txt,Prescription,None,None,take once on an empty stomach,avoid in liver impairment; may cause dizziness
+47.txt,Prescription,ondansetron,4-8 mg,take 30 minutes before meals or ,monitor for headaches or dizziness
+48.txt,Prescription,digoxin,25 mg,take once daily,monitoring of blood levels and heart function
+49.txt,Prescription,cefixime,400 mg,take twice daily after meals,complete the course; avoid skipping doses
+50.txt,Prescription,carbamazepine,1200 mg,take 2–4 times daily,monitor blood counts and liver function
+51.txt,Prescription,carbamazepine,200-1200 mg,take 2-4 times daily,monitor blood counts and liver function
+52.txt,Prescription,erythromycin,500 mg,take 2–4 times daily with food,complete the course
+53.txt,Prescription,verapamil,120 mg,take once or twice daily with food,monitor heart rate and blood pressure
+54.txt,Prescription,esomeprazole,40 mg,"take 1 hour before meals, use without doctor's advice",avoid prolonged use without doctor's advice
+55.txt,Prescription,sitagliptin,100 mg,take once daily with or without food,monitor blood sugar levels; avoid in severe kidney issues
+56.txt,Prescription,domperidone,10 mg,"use in severe liver or heart conditions  , take 15-30 minutes before meals  ",avoid use in severe liver or heart conditions  
+57.txt,Prescription,prochlorperazine,5-10 mg,take 1-3 times daily with food or milk,avoid alcohol
+58.txt,Prescription,nitroglycerin,6 mg,take one tablet and place under the tongue during chest pain,avoid with phosphodiesterase inhibitors (e
+59.txt,Prescription,enalapril,40 mg,take once or twice daily,monitor for cough or kidney issues
+60.txt,Prescription,"penicillin, amoxicillin",625 mg,take after food with water,avoid if allergic to penicillin
+61.txt,Prescription,"azithral, azithromycin",500 mg,"take one hour before or two hours after meals, take with antacids",do not take with antacids
+62.txt,Prescription,cefixime,200 mg,take with or without food  ,consult your doctor if you have kidney problems  
+63.txt,Prescription,"dolo 650, paracetamol","4g, 650 mg",take with food or milk,do not exceed 4g per day
+64.txt,Prescription,"pantocid, pantoprazole",40 mg,"use without medical supervision, take on an empty stomach in the morning",avoid long-term use without medical supervision
+65.txt,Prescription,"fexofenadine, allegra",120 mg,take before exposure to allergens,avoid alcohol and grapefruit juice
+66.txt,Prescription,metronidazole,400 mg,"use, take with food",avoid alcohol during and 48 hours after use
+67.txt,Prescription,fluconazole,150 mg,take once daily,avoid in liver dysfunction; monitor for side effects
+68.txt,Prescription,methotrexate,25 mg,take once weekly as prescribed,avoid alcohol; monitor liver function
+69.txt,Prescription,gabapentin,1800 mg,take once daily at bedtime or as prescribed,avoid alcohol
+70.txt,Prescription,propranolol,120 mg,take twice daily before meals,avoid abrupt discontinuation; monitor for low heart rate
+71.txt,Prescription,ranitidine,150 mg,"use with caution in kidney disease, take before meals",caution in kidney disease
+72.txt,Prescription,"lactulose, fluids",15 ml,take with plenty of fluids  ,monitor dose to prevent diarrhea  
+73.txt,Prescription,"aspirin, ecosprin",75 mg,take with food or milk,avoid if you have ulcers
+74.txt,Prescription,levothyroxine,50 mg,"take on empty stomach, morning",do not change dose without consulting doctor
+75.txt,Prescription,hydroxyzine,25 mg,take at night  ,caution: may cause drowsiness  
+76.txt,Prescription,norfloxacin,400 mg,take on empty stomach with water,avoid dairy products with medicine
+77.txt,Prescription,"ibuprofen, paracetamol",1 tablet,take after food  ,avoid if history of ulcers  
+78.txt,Prescription,azithromycin,500 mg,take on an empty stomach,complete full course
+79.txt,Prescription,rabeprazole,20 mg,"use, take 30 minutes before food",avoid long-term use
+80.txt,Prescription,cetirizine,10 mg,take at night,warn: may cause drowsiness
+81.txt,Prescription,metformin,500 mg,take with meals,monitor blood sugar
+82.txt,Prescription,povidone,10 ml,"apply twice daily  , apply to affected area  ",avoid contact with eyes  
+83.txt,Prescription,domperidone,10 mg,"use  , take before meals  ",avoid long-term use  
+84.txt,Prescription,"calpol, paracetamol",500 mg,take with food,avoid overdose
+85.txt,Prescription,avil,25 mg,take at bedtime,caution: may cause drowsiness
+86.txt,Prescription,zerodol,100 mg,take after meals,avoid in kidney/liver disease
+87.txt,Prescription,"b-complex vitamins, becosules",1 capsule,take after meals,do not exceed dose
+88.txt,Prescription,diclofenac,100 mg,take after food,avoid in ulcers
+89.txt,Prescription,prednisolone,10 mg,None,avoid abrupt discontinuation; monitor for side effects  
+90.txt,Prescription,"chlorpheniramine, phenylephrine, paracetamol",1 tablet,take with water  ,warn: may cause drowsiness  
+91.txt,Prescription,phenytoin,100-300 mg,take at the same time daily  ,monitor blood levels and liver function  
+92.txt,Prescription,"omeprazole, domperidone",1 capsule,"take 30 min before breakfast  , use only  ",consult doctor for long-term use only  
+93.txt,Prescription,"ibuprofen, paracetamol",1 tablet,take with food,avoid with ulcers
+94.txt,Prescription,"phenylephrine, chlorpheniramine",1 tablet,take after food  ,warn: may cause sleepiness  
+95.txt,Prescription,"ciprofloxacin, ciplox",500 mg,take on empty stomach,avoid dairy with dose
+96.txt,Prescription,telmisartan,40 mg,take at same time daily,monitor blood pressure
+97.txt,Prescription,esomeprazole,40 mg,take 1 hour before meals,do not chew capsule
+98.txt,Prescription,"folvite, folic acid",5 mg,take daily with meals  ,do not overdose  
+99.txt,Prescription,albendazole,400 mg,take with food  ,complete deworming for all family members  
+100.txt,Prescription,"diclofenac, paracetamol",1 tablet,take after food,avoid with gastric ulcers
+101.txt,Prescription,amoxicillin,500 mg,take every 8 hours,complete the course
+102.txt,Prescription,trazodone,150 mg,take once daily at bedtime,avoid alcohol
+103.txt,Prescription,"desloratadine, dazit",5 mg,take at night,avoid alcohol
+104.txt,Prescription,tramadol,100 mg,take every 4–6 hours as needed,avoid alcohol
+105.txt,Prescription,labetalol,400 mg,take 2–3 times daily,avoid abrupt discontinuation; monitor blood pressure
